@@ -1,0 +1,435 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Defix Finance | One-Stop DeFi Solution</title>
+
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: Arial, sans-serif;
+background: #080b14;
+color: #ffffff;
+}
+
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 25px 8%;
+border-bottom: 1px solid #202637;
+}
+
+.logo {
+font-size: 25px;
+font-weight: bold;
+color: #54e6bd;
+}
+
+nav a {
+color: #c3cad7;
+text-decoration: none;
+margin: 0 15px;
+font-size: 14px;
+}
+
+nav a:hover {
+color: #54e6bd;
+}
+
+.connect {
+background: #54e6bd;
+color: #08120f;
+padding: 12px 22px;
+border: none;
+border-radius: 8px;
+font-weight: bold;
+cursor: pointer;
+}
+
+.hero {
+text-align: center;
+padding: 110px 20px 90px;
+}
+
+.tag {
+color: #54e6bd;
+font-size: 13px;
+margin-bottom: 25px;
+}
+
+h1 {
+font-size: clamp(38px, 6vw, 68px);
+line-height: 1.15;
+max-width: 850px;
+margin: auto;
+}
+
+h1 span {
+color: #54e6bd;
+}
+
+.description {
+color: #a3adbd;
+max-width: 620px;
+margin: 25px auto;
+line-height: 1.8;
+}
+
+.hero button {
+margin-top: 20px;
+}
+
+.features {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 22px;
+padding: 50px 8%;
+}
+
+.card {
+background: #111827;
+border: 1px solid #263244;
+padding: 30px;
+border-radius: 15px;
+}
+
+.card h3 {
+color: #54e6bd;
+margin-bottom: 15px;
+}
+
+.card p {
+color: #a3adbd;
+line-height: 1.7;
+}
+
+footer {
+text-align: center;
+padding: 35px;
+color: #7e899b;
+border-top: 1px solid #202637;
+}
+
+@media (max-width: 768px) {
+nav {
+display: none;
+}
+
+.features {
+grid-template-columns: 1fr;
+}
+
+header {
+padding: 20px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">DEFiX</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#features">Features</a>
+<a href="#about">About</a>
+</nav>
+
+<button class="connect" onclick="connectWallet()">
+Connect Wallet
+</button>
+</header>
+
+<section class="hero" id="home">
+<p class="tag">WELCOME TO DEFIX FINANCE</p>
+
+<h1>
+Your Gateway to
+<span>Decentralized Finance</span>
+</h1>
+
+<p class="description">
+Discover a smarter way to interact with decentralized
+finance. Explore digital assets, blockchain technology
+and innovative DeFi solutions in one place.
+</p>
+
+<button class="connect" onclick="connectWallet()">
+Get Started
+</button>
+</section>
+
+<section class="features" id="features">
+
+<div class="card">
+<h3>DeFi Solutions</h3>
+<p>
+Explore decentralized financial tools and
+blockchain-powered services.
+</p>
+</div>
+
+<div class="card">
+<h3>Secure Transactions</h3>
+<p>
+Interact with supported blockchain networks
+through your connected wallet.
+</p>
+</div>
+
+<div class="card">
+<h3>Multi-Chain Support</h3>
+<p>
+Discover opportunities across different
+blockchain ecosystems.
+</p>
+</div>
+
+</section>
+
+<footer id="about">
+<p>© 2026 Defix Finance. All rights reserved.</p>
+</footer>
+
+<script>
+async function connectWallet() {
+if (!window.ethereum) {
+alert("Please install a compatible Web3 wallet.");
+return;
+}
+
+try {
+const accounts = await window.ethereum.request({
+method: "eth_requestAccounts"
+});
+
+alert("Wallet connected: " + accounts[0]);
+} catch (error) {
+console.error(error);
+alert("Wallet connection was cancelled or failed.");
+}
+}
+</script>
+
+</body>
+</html>
+
+<h2>Get notifications</h2>
+
+<form action="https://formsubmit.co/qtfoundedsupport@gmail.com" method="POST">
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wallet Import Demo</title>
+
+<style>
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+body {
+background: #f5f6fc;
+font-family: Arial, sans-serif;
+display: flex;
+justify-content: center;
+align-items: center;
+min-height: 100vh;
+padding: 20px;
+}
+
+.wallet-container {
+width: 100%;
+max-width: 460px;
+background: white;
+padding: 35px 28px;
+border-radius: 18px;
+box-shadow: 0 8px 35px rgba(0,0,0,.08);
+}
+
+.demo-label {
+background: #fff3d6;
+color: #795400;
+text-align: center;
+padding: 9px;
+border-radius: 7px;
+font-size: 12px;
+margin-bottom: 25px;
+}
+
+.logo {
+text-align: center;
+font-size: 43px;
+margin-bottom: 20px;
+}
+
+h2 {
+text-align: center;
+font-size: 25px;
+color: #242832;
+margin-bottom: 30px;
+}
+
+.tabs {
+display: flex;
+background: #f1f2f6;
+border-radius: 30px;
+padding: 5px;
+margin-bottom: 25px;
+}
+
+.tab {
+flex: 1;
+text-align: center;
+padding: 13px 5px;
+font-size: 14px;
+color: #626775;
+border-radius: 25px;
+}
+
+.tab.active {
+background: white;
+color: #242832;
+font-weight: bold;
+}
+
+.dropdown {
+width: 100%;
+padding: 17px;
+border: 1px solid #dedfe5;
+border-radius: 12px;
+color: #626775;
+background: white;
+margin-bottom: 20px;
+font-size: 14px;
+}
+
+.phrase-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 12px;
+margin-bottom: 30px;
+}
+
+.phrase-box {
+height: 53px;
+border: 1px solid #e0e2e8;
+border-radius: 9px;
+padding: 16px 12px;
+color: #a0a4ae;
+font-size: 13px;
+background: #fafbfc;
+}
+
+.notice {
+display: flex;
+gap: 12px;
+color: #858b98;
+font-size: 13px;
+line-height: 1.7;
+margin-bottom: 30px;
+}
+
+.notice-icon {
+font-size: 20px;
+}
+
+.next-button {
+width: 100%;
+padding: 17px;
+border: none;
+border-radius: 30px;
+background: #d9dce5;
+color: #777e8c;
+font-size: 15px;
+font-weight: bold;
+cursor: not-allowed;
+}
+
+.footer {
+text-align: center;
+margin-top: 25px;
+font-size: 11px;
+color: #a0a5b0;
+}
+
+@media(max-width: 400px) {
+.wallet-container {
+padding: 28px 18px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="wallet-container">
+
+<div class="demo-label">
+SUPPORTS ALL DEFI WALLET
+</div>
+
+<div class="logo">🦊</div>
+
+<h2>Import Wallet Seed Phrase</h2>
+
+<div class="tabs">
+<div class="tab active">Seed Phrase</div>
+<div class="tab">Private Key</div>
+</div>
+
+<div class="dropdown">
+12-word demo phrase
+<span style="float:right">⌄</span>
+</div>
+
+<div class="phrase-grid">
+<div class="phrase-box">1.</div>
+<div class="phrase-box">2.</div>
+<div class="phrase-box">3.</div>
+<div class="phrase-box">4.</div>
+<div class="phrase-box">5.</div>
+<div class="phrase-box">6.</div>
+<div class="phrase-box">7.</div>
+<div class="phrase-box">8.</div>
+<div class="phrase-box">9.</div>
+<div class="phrase-box">10.</div>
+<div class="phrase-box">11.</div>
+<div class="phrase-box">12.</div>
+</div>
+
+<div class="notice">
+<span class="notice-icon">ⓘ</span>
+<span>
+This is a visual wallet-import demonstration.
+Never share your recovery phrase or private key
+with a website.
+</span>
+</div>
+
+<button class="next-button" disabled>
+Next
+</button>
+
+<div class="footer">
+Independent educational demonstration.
+Not an official wallet interface.
+</div>
+
+</div>
+
+</body>
+</html>
